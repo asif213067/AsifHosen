@@ -2,6 +2,47 @@ import type { Project } from "@/types/portfolio";
 
 export const projects: Project[] = [
   {
+    id: "hireloop",
+    title: "HireLoop",
+    kind: "Full-stack job recruitment platform",
+    short:
+      "A modern job platform connecting job seekers, recruiters, and administrators with seamless job discovery, recruitment, application tracking, and subscription management.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Better Auth",
+      "Stripe",
+      "Tailwind CSS",
+      "TanStack Query",
+      "Motion",
+    ],
+    screenshots: [
+      "/images/projects/hireloop-1.png",
+      "/images/projects/hireloop-2.png",
+      "/images/projects/hireloop-3.png",
+    ],
+    description: [
+      "HireLoop is a full-stack job recruitment platform designed to connect job seekers with employers through a streamlined hiring experience. Job seekers can explore opportunities, search and filter listings, apply for jobs, manage their profiles, and track application progress. Recruiters can manage company profiles, publish job openings, review applications, and manage candidates, while administrators oversee users, companies, jobs, subscriptions, and platform activity.",
+      "The Next.js client integrates with a Node.js and Express backend powered by MongoDB. Better Auth handles authentication, while server-side role-based authorization protects private resources and dashboard operations. The platform also includes Stripe-powered subscription payments, a notification system, application management, and client-side caching with TanStack Query for a faster and smoother user experience.",
+    ],
+    highlights: [
+      "Job search with filtering, sorting, and pagination",
+      "Dedicated dashboards for job seekers, recruiters, and administrators",
+      "Job application workflow with status tracking and candidate management",
+      "Recruiter company profiles and job posting management",
+      "Authentication and role-based authorization with Better Auth",
+      "Stripe subscription and payment integration",
+      "Notification system for application updates and platform activity",
+      "Client-side data caching with TanStack Query for improved performance",
+    ],
+    liveUrl: "https://hireloop-by-asif.vercel.app",
+    githubUrl: "https://github.com/asif213067/Hireloop-Client",
+  },
+  {
     id: "pizzahub",
     title: "PizzaHub",
     kind: "Pizza ordering and delivery platform",
