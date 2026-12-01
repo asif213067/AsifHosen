@@ -14,5 +14,5 @@ export const siteLinks: SiteLink[] = [
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
   { label: "Education", href: "#education" },
-  // { label: "Publications", href: "#publications" },
+  { label: "Articles", href: "#articles" },
 ];

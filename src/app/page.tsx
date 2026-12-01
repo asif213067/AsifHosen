@@ -9,7 +9,7 @@ import { Projects } from "@/components/sections/projects";
 // import { DsaOverview } from "@/components/sections/dsa-overview";
 import { Education } from "@/components/sections/education";
 // import { Certifications } from "@/components/sections/certifications";
-// import { Publications } from "@/components/sections/publications";
+import { Articles } from "@/components/sections/articles";
 
 
 export default function Home() {
@@ -25,7 +25,7 @@ export default function Home() {
         {/* <DsaOverview /> */}
         <Education />
         {/* <Certifications /> */}
-        {/* <Publications /> */}
+        <Articles />
         <Contact />
       </main>
       <Footer />

@@ -8,6 +8,29 @@ export interface Skill {
   logo?: string;
 }
 
+export interface ArticleSection {
+  heading: string;
+  paragraphs: string[];
+  /** Present in article data but intentionally not rendered in the UI. */
+  image?: string;
+  imageAlt?: string;
+}
+
+export interface Article {
+  id: string;
+  slug: string;
+  title: string;
+  subtitle: string;
+  category: string;
+  publishedAt: string;
+  readTime: string;
+  excerpt: string;
+  coverImage: string;
+  coverImageAlt: string;
+  tags: string[];
+  content: ArticleSection[];
+}
+
 export interface ExperienceItem {
   id: string;
   role: string;
@@ -81,19 +104,6 @@ export interface Certification {
   skills: string[];
 }
 
-export interface Publication {
-  id: string;
-  title: string;
-  publisher: string;
-  venue: string;
-  publishedAt: string;
-  abstract: string;
-  authors: string[];
-  image?: string;
-  paperUrl?: string;
-  doi?: string;
-}
-
 export interface DsaStats {
   platform: string;
   profileUrl: string;
@@ -157,19 +167,6 @@ export interface Certification {
   image?: string;
   credentialUrl?: string;
   skills: string[];
-}
-
-export interface Publication {
-  id: string;
-  title: string;
-  publisher: string;
-  venue: string;
-  publishedAt: string;
-  abstract: string;
-  authors: string[];
-  image?: string;
-  paperUrl?: string;
-  doi?: string;
 }
 
 export interface DsaStats {
