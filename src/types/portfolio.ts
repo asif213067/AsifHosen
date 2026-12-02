@@ -31,6 +31,18 @@ export interface Article {
   content: ArticleSection[];
 }
 
+export type CodingProfileId =
+  | "leetcode"
+  | "codeforces"
+  | "codechef"
+  | "codelab";
+
+export interface CodingProfile {
+  id: CodingProfileId;
+  name: string;
+  url: string;
+}
+
 export interface ExperienceItem {
   id: string;
   role: string;

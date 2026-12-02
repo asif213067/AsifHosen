@@ -94,7 +94,7 @@ export function ArticleDialog({
                         src={section.image}
                         alt={section.imageAlt || section.heading}
                         fill
-                        sizes="(min-width: 1024px) 896px, 92vw"
+                        sizes="(min-width: 1024px) 800px, 92vw"
                         className="object-cover"
                         onError={() => handleSectionImageError(section.heading)}
                       />
