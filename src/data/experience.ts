@@ -2,8 +2,8 @@ import type { ExperienceItem } from "@/types/portfolio";
 
 export const experience: ExperienceItem[] = [
   {
-    id: "frontend-developer",
-    role: "Frontend Developer",
+    id: "full-stack-developer",
+    role: "Full-Stack Developer Intern",
     company: "Xzoona",
     companyUrl: "https://www.linkedin.com/company/xzoona/home/",
     // companyLogo: "/images/companies/xzoonz.jfif",
