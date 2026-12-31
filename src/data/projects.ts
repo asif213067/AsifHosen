@@ -2,6 +2,53 @@ import type { Project } from "@/types/portfolio";
 
 export const projects: Project[] = [
   {
+    id: "abarbazar",
+    title: "AbarBazar",
+    kind: "Full-stack pre-owned marketplace platform",
+    short:
+      "A modern Bangladesh-based marketplace connecting buyers and sellers to discover, buy, and sell pre-owned products through secure authentication, product management, online payments, and AI-powered assistance.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Mongoose",
+      "Better Auth",
+      "JWT",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "TanStack Query",
+      "React Hook Form",
+      "Zod",
+      "Motion",
+      "Recharts",
+      "Stripe",
+      "SSLCommerz",
+      "Google Gemini AI",
+      "ImgBB",
+      "ImageKit",
+    ],
+    screenshots: [
+      "/images/projects/abarbazar-1.png",
+      "/images/projects/abarbazar-2.png",
+      "/images/projects/abarbazar-3.png",
+    ],
+    description: [
+      "AbarBazar is a full-stack pre-owned marketplace connecting buyers and sellers across Bangladesh. Users can discover products, manage listings, place orders, and track purchases through dedicated dashboards.",
+      "Built with Next.js, Express, and MongoDB, the platform features Better Auth, role-based access, Stripe and SSLCommerz payments, notifications, and a Gemini-powered AI shopping assistant.",
+    ],
+    highlights: [
+      "Buyer, seller, and admin dashboards with role-based access control",
+      "Product listings, advanced search, filtering, and order management",
+      "Stripe and SSLCommerz payment integrations with refund request management",
+      "Gemini-powered AI shopping assistant and real-time in-app notifications",
+    ],
+    liveUrl: "https://abarbazar-by-asif.vercel.app/",
+    githubUrl: "https://github.com/asif213067/AbarBazar-Client",
+  },
+  {
     id: "hireloop",
     title: "HireLoop",
     kind: "Full-stack job recruitment platform",

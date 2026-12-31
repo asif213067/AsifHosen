@@ -29,6 +29,5 @@ export const profile: Profile = {
   socials: [
     { label: "GitHub", href: "https://github.com/asif213067" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/asif-hosen" },
-    // { label: "LeetCode", href: "https://leetcode.com/u/your-username" },
   ],
 };
